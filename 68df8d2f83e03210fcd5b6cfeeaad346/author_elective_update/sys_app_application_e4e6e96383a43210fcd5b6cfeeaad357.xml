@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="DELETE">
+        <active>true</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name/>
+        <order>100</order>
+        <roles>admin,x_1843411_traini_0.Content Manager,x_1843411_traini_0.Content Contributer</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-18 18:01:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e4e6e96383a43210fcd5b6cfeeaad357</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Topic</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Content Management" source="x_1843411_traini_0">68df8d2f83e03210fcd5b6cfeeaad346</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">68df8d2f83e03210fcd5b6cfeeaad346</sys_scope>
+        <sys_update_name>sys_app_application_e4e6e96383a43210fcd5b6cfeeaad357</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-18 18:01:15</sys_updated_on>
+        <title>Topic</title>
+        <view_name/>
+    </sys_app_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Content Management">68df8d2f83e03210fcd5b6cfeeaad346</application>
+        <file_path/>
+        <instance_id>f76e300a1bd6029039a54089bd4bcbae</instance_id>
+        <instance_name>dev272687</instance_name>
+        <name>sys_app_application_e4e6e96383a43210fcd5b6cfeeaad357</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application"><sys_app_application action="INSERT_OR_UPDATE"><active>true</active><category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category><description/><device_type>browser</device_type><hint/><name/><order>100</order><roles>admin,x_1843411_traini_0.Content Manager,x_1843411_traini_0.Content Contributer</roles><sys_class_name>sys_app_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-18 18:01:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e4e6e96383a43210fcd5b6cfeeaad357</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Topic</sys_name><sys_overrides/><sys_package display_value="Training Content Management" source="x_1843411_traini_0">68df8d2f83e03210fcd5b6cfeeaad346</sys_package><sys_policy/><sys_scope display_value="Training Content Management">68df8d2f83e03210fcd5b6cfeeaad346</sys_scope><sys_update_name>sys_app_application_e4e6e96383a43210fcd5b6cfeeaad357</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-18 18:01:15</sys_updated_on><title>Topic</title><view_name/></sys_app_application></record_update>]]></payload>
+        <payload_hash>-795931327</payload_hash>
+        <record_name>Topic</record_name>
+        <reverted_from/>
+        <source>e4df8d2f83e03210fcd5b6cfeeaad34b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-18 18:01:15</sys_created_on>
+        <sys_id>fbf6e96383a43210fcd5b6cfeeaad35f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199f87ba1300000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-18 18:01:15</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>63f6e9639fa43210c681e94b2585995f</update_guid>
+        <update_guid_history>63f6e9639fa43210c681e94b2585995f:-795931327</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Topic">d5a7e9a383a43210fcd5b6cfeeaad3ec</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-18 18:04:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_application">sys_app_application</sys_db_object>
+        <sys_id>1226ca09ff5748a78acb608a35f60d71</sys_id>
+        <sys_metadata>e4e6e96383a43210fcd5b6cfeeaad357</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Topic</sys_name>
+        <sys_package display_value="Training Content Management" source="x_1843411_traini_0">68df8d2f83e03210fcd5b6cfeeaad346</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">68df8d2f83e03210fcd5b6cfeeaad346</sys_scope>
+        <sys_scope_delete display_value="">64a73bbe93214e74a947f75a9ce23a51</sys_scope_delete>
+        <sys_update_name>sys_app_application_e4e6e96383a43210fcd5b6cfeeaad357</sys_update_name>
+        <sys_update_version display_value="sys_app_application_e4e6e96383a43210fcd5b6cfeeaad357">fbf6e96383a43210fcd5b6cfeeaad35f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-18 18:04:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
