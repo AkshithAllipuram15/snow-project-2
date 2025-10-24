@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>x_1843411_traini_0_ai_summary</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-19 17:30:21</sys_created_on>
+        <sys_id>a489267b83643210fcd5b6cfeeaad3ee</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_1843411_traini_0_ai_summary</sys_name>
+        <sys_package display_value="Training Content Management" source="x_1843411_traini_0">68df8d2f83e03210fcd5b6cfeeaad346</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">68df8d2f83e03210fcd5b6cfeeaad346</sys_scope>
+        <sys_update_name>sys_ui_policy_action_a489267b83643210fcd5b6cfeeaad3ee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-19 17:32:08</sys_updated_on>
+        <table>incident</table>
+        <ui_policy display_value="testing ui">a489267b83643210fcd5b6cfeeaad3e9</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=a489267b83643210fcd5b6cfeeaad3ee"/>
+</record_update>
